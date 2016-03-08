@@ -1,5 +1,5 @@
-The Data Models for the Couch DB was created with respect to the Spec of The Tin Can standard : 
-https://github.com/adlnet/xAPI-Spec/blob/1.0.3/xAPI.md. The implementation of the below described Data Models can be found in /server/models, where we had also commented some features not yet implemented.   
+The Data Models for the Couch DB was created with respect to the Spec of The Tin Can standard: 
+https://github.com/adlnet/xAPI-Spec/blob/1.0.3/xAPI.md. The implementation of the below described Data Models can be found in /server/models, where we had also commented some features not yet implemented or not used in this stage of our project. Our principil mission is to show the compatibility between LRS spec and Cozy cloud.   
 
 ### Data Model for Verbs    
 Each verb is characterized by its **display** attribute for human readable representation of the Verb in one or more languages, and its **id** attribute that references to the list of verbs used by Tin Can Standard, found here : http://xapi.vocab.pub/datasets/adl/ . 
