@@ -9,9 +9,9 @@ Find more about this Project here :
 *   Context and presentation of this project
 *   Features and user manual
 *   Architecture, Development and Deployment of the Cozy application
-**     Data Models
-**     User Interface and First-party clients 
-**     Oauth2 and Third-party clients
+*     Data Models
+*     User Interface and First-party clients 
+*     Oauth2 and Third-party clients
 *   Project improvements
     
   
