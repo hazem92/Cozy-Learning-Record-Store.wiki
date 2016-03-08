@@ -6,7 +6,7 @@ This project will allow Tin Can users to protect more their data and introduce t
 
 Find more about this Project here :
 
-*   [Context and presentation of this project]()
+*   [Context and presentation of this project](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Context-and-presentation-of-this-project)
     * [Presentation of Cozy Cloud](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Presentation-of-Cozy-Cloud)
     * [Presentation of Tin Can](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Presentation-of-Tin-Can)
 *   [Features and user manual]()
