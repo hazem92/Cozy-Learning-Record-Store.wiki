@@ -1,4 +1,4 @@
-* * * # Welcome to the Cozy-Learning-Record-Store wiki!
+# Welcome to the Cozy-Learning-Record-Store wiki!
 
 This is a project for third-year students of Telecom Bretagne. We are creating a full Learning Record Store
 for Tin Can (xAPI) as a Cozy application in a special personal cloud called Cozy cloud.
@@ -9,9 +9,9 @@ Find more about this Project here :
 *   Context and presentation of this project
 *   Features and user manual
 *   Architecture, Development and Deployment of the Cozy application
-    +     Data Models
-    +     User Interface and First-party clients 
-    +     Oauth2 and Third-party clients
+    *     Data Models
+    *     User Interface and First-party clients 
+    *     Oauth2 and Third-party clients
 *   Project improvements
     
   
