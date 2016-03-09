@@ -14,7 +14,7 @@ Find more about this Project here :
     *     [Data Models](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Data-Models)
     *     [User Interface and First-party clients](User Interface and First party clients)
     *     [Oauth2 and Third-party clients]()
-*   [Project improvements]()
+*   [Project improvements](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Project-improvements)
     
   
   
