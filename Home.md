@@ -12,7 +12,7 @@ Find more about this Project here :
 *   [Features and user manual](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Features-and-user-manual)
 *   [Architecture, Development and Deployment of the Cozy application]()
     *     [Data Models](https://github.com/hazem92/Cozy-Learning-Record-Store/wiki/Data-Models)
-    *     [User Interface and First-party clients]()
+    *     [User Interface and First-party clients](User Interface and First party clients)
     *     [Oauth2 and Third-party clients]()
 *   [Project improvements]()
     
