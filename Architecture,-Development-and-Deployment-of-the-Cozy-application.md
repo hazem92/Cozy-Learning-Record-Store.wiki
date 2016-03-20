@@ -6,7 +6,7 @@ The project is divided mainly in two parts : client side and server side. In the
 We define the models to be used by CouchDB in **/models** (like described in this wiki) and controllers in **/controllers** . We added a public controller to be used four routes to be not tratead by the cozy proxy. 
                        
 **Oauth2:**         
-
+The rest of files is dedicated to the implementation of the ouath 2 server. We use for test a dir **/db** to store user and client infos. 
 
 
 ### Development       
