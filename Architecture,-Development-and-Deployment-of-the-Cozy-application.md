@@ -10,3 +10,5 @@ The rest of files is dedicated to the implementation of the ouath 2 server. We u
 
 
 ### Development       
+For inforamation related to cozy app process, you can find all informations in their dev guide : 
+[https://dev.cozy.io](https://dev.cozy.io)
